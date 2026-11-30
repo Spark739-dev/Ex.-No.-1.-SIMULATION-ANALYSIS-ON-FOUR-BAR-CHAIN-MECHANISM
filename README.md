@@ -53,10 +53,11 @@
 
 
 ## Output:
-<img width="1917" height="950" alt="Screenshot 2026-11-28 152217" src="https://github.com/user-attachments/assets/282cdef0-a646-4403-9cee-3ef33c9de711" />
+ 
+<img width="1046" height="488" alt="Screenshot 2026-11-30 085730" src="https://github.com/user-attachments/assets/5816c70e-ecc8-487c-ab63-835af22316d6" />
 
 
-<img width="1917" height="915" alt="Screenshot 2026-11-28 152243" src="https://github.com/user-attachments/assets/9f005538-6297-4965-a8e1-a2e16e705116" />
+<img width="1262" height="572" alt="Screenshot 2026-11-30 090018" src="https://github.com/user-attachments/assets/e2028aeb-1f4b-4c0d-b7d9-8807d4d8d8f0" />
 
 
 
